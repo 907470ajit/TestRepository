@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: orders-service
+  datasource:
+    url: jdbc:postgresql://orders-db.internal:5432/orders
+    username: orders_app
+  kafka:
+    bootstrap-servers: kafka-broker.internal:9092
+aws:
+  region: us-east-1
+  s3:
+    bucket: orders-invoices-bucket
